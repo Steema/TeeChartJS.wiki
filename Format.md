@@ -1,8 +1,6 @@
-## Format
+Most objects (like Series, Annotations and chart sub-objects) include a `format` property to group all visual attributes in a common place.
 
-Most objects (like Series, Annotations and chart sub-objects) include a “format” property to group all visual attributes in a common place.
-
-The Format  class provides the following properties:
+The [`Format`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Format.html) class provides the following properties:
 
 * [`fill`](#fill)
 * [`round`](round)
