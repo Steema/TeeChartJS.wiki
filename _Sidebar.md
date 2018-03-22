@@ -14,7 +14,7 @@ Chart formatting
 
 Series
 * [Adding data to series](https://github.com/Steema/TeeChartJS/wiki/Series-Data)
-* Series
+* [Series](https://github.com/Steema/TeeChartJS/wiki/Series)
 * Series and Colors
 
 Other parts of the Chart
