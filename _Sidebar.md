@@ -1,7 +1,7 @@
 [Introduction](https://github.com/Steema/TeeChartJS/wiki)
 
 Elements
-* The Tee namespace
+* [The Tee namespace](https://github.com/Steema/TeeChartJS/wiki/Tee-namespace)
 * The Canvas
 
 Chart formatting
