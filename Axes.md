@@ -1,5 +1,3 @@
-## Axes
-
 Most Series data are displayed using axes to convert from data values to canvas pixel coordinates. Some series like [`Pie`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Pie.html) and [`Donut`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Donut.html) do not use axes.
 
 Each [`Chart`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Chart.html) has an [`Axes`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Chart.Axes.html) property containing a list of Axis.  
