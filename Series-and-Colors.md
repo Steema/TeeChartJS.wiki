@@ -1,8 +1,8 @@
 ## Series and Colors
 
-Charts have a [`Palette`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Palette.html) property (an array [ ] of colors in string format).
+Charts have a `palette` property (an array [ ] of colors in string format).
 
-This `palette` is used by series to paint its points, and by chart legend to display series items symbols.
+This [`Palette`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Palette.html) is used by series to paint its points, and by chart legend to display series items symbols.
 
 ```javascript
 Chart1.palette = [ “red”, “blue”, “green”, “yellow” ];
