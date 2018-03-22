@@ -1,9 +1,9 @@
 ## Axes
 
-Most Series data are displayed using axes to convert from data values to canvas pixel coordinates. Some series like [`Pie`](http://teechart.net/docs/teechart/jscript/lib/Tee.Pie.html) and [`Donut`](http://teechart.net/docs/teechart/jscript/lib/Tee.Donut.html) do not use axes.
+Most Series data are displayed using axes to convert from data values to canvas pixel coordinates. Some series like [`Pie`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Pie.html) and [`Donut`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Donut.html) do not use axes.
 
-Each [`Chart`](http://teechart.net/docs/teechart/jscript/lib/Tee.Chart.html) has an [`Axes`](http://teechart.net/docs/teechart/jscript/lib/Tee.Chart.Axes.html) property containing a list of Axis.  
-There exist four default [`Axis`](http://teechart.net/docs/teechart/jscript/lib/Tee.Chart.Axis.html) inside a chart:  `left`, `top`, `right` and `bottom`.
+Each [`Chart`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Chart.html) has an [`Axes`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Chart.Axes.html) property containing a list of Axis.  
+There exist four default [`Axis`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Chart.Axis.html) inside a chart:  `left`, `top`, `right` and `bottom`.
 
 ```javascript
 var a = Chart1.axes.left;
@@ -11,7 +11,7 @@ var a = Chart1.axes.left;
 
 ### Series relationship
 
-Each [`Series`](http://teechart.net/docs/teechart/jscript/lib/Tee.Series.html) has two properties that control which horizontal and vertical axes are used: `horizAxis` and `vertAxis`.
+Each [`Series`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Series.html) has two properties that control which horizontal and vertical axes are used: `horizAxis` and `vertAxis`.
 
 By default, the horizontal axis is `bottom`, and the vertical axis is `left`, but you can change it:
 
