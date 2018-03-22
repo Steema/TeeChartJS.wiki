@@ -1,5 +1,3 @@
-## Chart Wall
-
 The rectangular space where axes are painted is called “the back wall”.
 
 Formatting is provided using the walls.back property:
