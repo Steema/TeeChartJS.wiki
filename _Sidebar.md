@@ -18,8 +18,8 @@ Series
 * Series and Colors
 
 Other parts of the Chart
-* Legend
-* Axes
+* [Legend](https://github.com/Steema/TeeChartJS/wiki/Legend)
+* [Axes](https://github.com/Steema/TeeChartJS/wiki/Axes)
 * Axes Wall
 
 Chart behaviour
