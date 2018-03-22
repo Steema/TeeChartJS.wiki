@@ -16,7 +16,8 @@ Inheriting from a common [`Series`](http://www.steema.com/files/public/teechart/
 * [`ColorGrid`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.ColorGrid.html)
 * [`Polar`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Polar.html)
 * [`Surface`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Surface.html)
-* [`Map`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Map.html)
+* [`Map`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/TeeMap.html)
+* [`ActivityGauge`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.ActivityGauge.html)
 
 ### Series Marks
 
