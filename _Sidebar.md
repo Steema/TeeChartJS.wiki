@@ -20,7 +20,7 @@ Series
 Other parts of the Chart
 * [Legend](https://github.com/Steema/TeeChartJS/wiki/Legend)
 * [Axes](https://github.com/Steema/TeeChartJS/wiki/Axes)
-* Axes Wall
+* [Wall](https://github.com/Steema/TeeChartJS/wiki/Wall)
 
 Chart behaviour
 * Zoom and Scroll
