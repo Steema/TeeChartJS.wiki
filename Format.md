@@ -60,7 +60,7 @@ s.gradient.visible = true;  // gradient object with colors, direction, etc
 
 ```javascript
 var f = Chart1.title.format.font;
-f.style = “22px Verdana”;   // or: “bold italic 14px Tahoma”, etc, etc
+f.style = “22px Verdana”;   // or: “bold italic 14px Tahoma”, etc
 f.fill = “blue”;
 f.shadow.visible = true;    // text drop-shadow
 f.stroke.fill = “white”;    // draws an outline around text
