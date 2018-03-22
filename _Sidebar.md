@@ -2,7 +2,7 @@
 
 Elements
 * [The Tee namespace](https://github.com/Steema/TeeChartJS/wiki/Tee-namespace)
-* The Canvas
+* [The Canvas](https://github.com/Steema/TeeChartJS/wiki/Canvas)
 
 Chart formatting
 * Bounds and position
