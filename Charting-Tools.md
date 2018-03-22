@@ -1,6 +1,6 @@
 ## Charting Tools
 
-Some features are implemented as a “tool” objects.  These objects can be added to a chart tools array property to activate them.
+Some features are implemented as “tool” objects. These objects can be added to a chart `tools` array property to activate them.
 
 * [Annotations](#Annotations)
 * [Tooltips](#Tooltips)
@@ -12,7 +12,7 @@ Some features are implemented as a “tool” objects.  These objects can be add
 
 ***
 
-### Annotations
+### [Annotations](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Annotation.html)
 
 Custom text can be displayed at any chart position using annotation tools:
 
@@ -31,7 +31,7 @@ b1.onclick=function(button,x,y) { alert("Clicked button 1"); }
 Chart1.tools.add( b1 );
 ```
 
-### Tooltips
+### [Tooltips](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.ToolTip.html)
 
 This tool displays series data when moving the mouse over series data point.
 
@@ -43,7 +43,7 @@ Chart1.tools.add(tip);
 
 The ToolTip tool provides onshow, onhide and ongettext events.
 
-### Cursors
+### [Cursors](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.CursorTool.html)
 
 Draggable cursor lines are implemented as a tool object:
 
@@ -56,7 +56,7 @@ Chart1.tools.add(t);
 
 The cursor tool includes a direction property (to display cursor as an horizontal line, vertical or both) and an onchange event that is triggered when the cursor is dragged.
 
-### Dragging Points
+### [Dragging Points](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.DragTool.html)
 
 The DragTool implements mouse / touch point dragging.
 
@@ -97,7 +97,7 @@ The scroller tool displays a simplified view of another chart and allows scrolli
 
 Please refer to [this demo](https://www.steema.com/files/public/teechart/html5/latest/demos/index.html?sample=intro/scroller.htm) for a complete example.
 
-### Series Animations
+### [Series Animations](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.SeriesAnimation.html)
 
 Simple animations performed by changing axis scales or rotating transformations:
 
