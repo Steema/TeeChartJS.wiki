@@ -14,7 +14,7 @@ Current script sizes are 111KB (minified) and 32KB (gzipped).
 1) Add the TeeChart script to your html page, preferabily at <head> tag:
 
 ```html
-<script src="http://steema.us/files/jscript/src/teechart.js" type="text/javascript"></script>
+<script src="https://www.steema.com/files/public/teechart/html5/latest/src/teechart.js" type="text/javascript"></script>
 ```
 
 2) Add the html5 canvas tag to display the chart:
