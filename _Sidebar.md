@@ -5,7 +5,7 @@ Elements
 * [The Canvas](https://github.com/Steema/TeeChartJS/wiki/Canvas)
 
 Chart formatting
-* Bounds and position
+* [Bounds and position](https://github.com/Steema/TeeChartJS/wiki/Bounds)
 * Format
 * Background
 * Title and Footer
