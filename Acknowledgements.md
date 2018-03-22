@@ -1,5 +1,3 @@
-## Acknowledgements
-
 The following are libraries and code snippets that have been used to develop TeeChartJS:
 
 * [date.format.js](http://blog.stevenlevithan.com/archives/date-time-format) by Steven Levithan  
