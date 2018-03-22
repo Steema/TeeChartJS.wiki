@@ -12,6 +12,8 @@ The Format  class provides the following properties:
 * [`stroke`](stroke)
 * [`font`](font)
 
+***
+
 ### `fill`
 A color in css string format. For example:  `#123456`,  `rgb(255,0,0)`, `rgba(0,255,0,0.5)` or `“blue”`
 
