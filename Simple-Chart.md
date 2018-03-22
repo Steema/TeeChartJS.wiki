@@ -39,12 +39,12 @@ The resulting output chart is a live chart looking like this static image (we ca
 The above code does the following:
 
 * Creates a [`Chart`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Chart.html) object, passing the canvas "id" as a parameter.
-* Calls the [`Chart`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Chart.html) [`addSeries`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Chart.html#addSeries) method, passing a new "Pie" series object, filled with an array of data numbers.
+* Calls the [`Chart`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Chart.html) [`addSeries`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Chart.html#addSeries) method, passing a new [`Pie`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Pie.html) series object, filled with an array of data numbers.
 * Calls the [`Chart`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Chart.html) [`draw()`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Chart.html#draw) method to generate and display the chart into "canvas".
 
 Notes:
 
-* The `Tee.` prefix refers to all contents inside TeeChart.js script. This prefix is necessary to avoid conflicts with potentially equal named global namespace objects.
+* The `Tee` prefix refers to all contents inside TeeChart.js script. This prefix is necessary to avoid conflicts with potentially equal named global namespace objects.
 * The canvas "id" parameter can also be a DOM object, for example `new Tee.Chart(document.getElementById("canvas"))`.
-* Available series styles are "Line", "Bar", "HorizBar", "PointXY", "Area", "HorizArea", "Pie", "Donut" and "Bubble".
+* Available series styles [here](https://github.com/Steema/TeeChartJS/wiki/Series).
 * Many series can be added and mixed to the same chart, but mixing Pie or Donut with non-circular styles might not be visually pleasant.
