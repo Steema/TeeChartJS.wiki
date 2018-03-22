@@ -4,7 +4,7 @@ Most objects (like Series, Annotations and chart sub-objects) include a “forma
 
 The Format  class provides the following properties:
 
-* [`fill`](#`fill`)
+* [`fill`](#fill)
 
 ### `fill`
 A color in css string format. For example:  `#123456`,  `rgb(255,0,0)`, `rgba(0,255,0,0.5)` or `“blue”`
