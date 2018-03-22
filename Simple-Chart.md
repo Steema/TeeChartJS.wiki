@@ -1,4 +1,4 @@
-### Creating a simple Chart
+## Creating a simple Chart
 
 1) Add the TeeChart script to your html page, preferabily at <head> tag:
 
