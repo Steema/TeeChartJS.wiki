@@ -14,7 +14,7 @@ This browser does not seem to support HTML5 Canvas.
 </canvas>
 ```
 
-3) Add code to create a Chart with sample data:
+3) Add code to create a [`Chart`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Chart.html) with sample data:
 
 ```javascript
 <script type="text/javascript">
@@ -39,7 +39,7 @@ The resulting output chart is a live chart looking like this static image (we ca
 The above code does the following:
 
 * Creates a Chart object, passing the canvas "id" as a parameter.
-* Calls the Chart `addSeries` method, passing a new "Pie" series object, filled with an array of data numbers.
+* Calls the Chart [`addSeries`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Chart.html#addSeries) method, passing a new "Pie" series object, filled with an array of data numbers.
 * Calls the Chart `draw()` method to generate and display the chart into "canvas".
 
 Notes:
