@@ -50,12 +50,12 @@ The resulting output chart is a live chart looking like this static image (we ca
 The above code does the following:
 
 * Creates a Chart object, passing the canvas "id" as a parameter.
-* Calls the Chart addSeries method, passing a new "Pie" series object, filled with an array of data numbers.
-* Calls the Chart draw() method to generate and display the chart into "canvas".
+* Calls the Chart `addSeries` method, passing a new "Pie" series object, filled with an array of data numbers.
+* Calls the Chart `draw()` method to generate and display the chart into "canvas".
 
 Notes:
 
-* The "Tee." prefix refers to all contents inside TeeChart.js script. This prefix is necessary to avoid conflicts with potentially equal named global namespace objects.
-* The canvas "id" parameter can also be a DOM object, for example: "new Tee.Chart(document.getElementById("canvas"))".
-* In this limited version, available series styles are "Line", "Bar", "HorizBar", "PointXY", "Area", "HorizArea", "Pie", "Donut" and "Bubble".
+* The `Tee.` prefix refers to all contents inside TeeChart.js script. This prefix is necessary to avoid conflicts with potentially equal named global namespace objects.
+* The canvas "id" parameter can also be a DOM object, for example `new Tee.Chart(document.getElementById("canvas"))`.
+* Available series styles are "Line", "Bar", "HorizBar", "PointXY", "Area", "HorizArea", "Pie", "Donut" and "Bubble".
 * Many series can be added and mixed to the same chart, but mixing Pie or Donut with non-circular styles might not be visually pleasant.
