@@ -12,14 +12,14 @@ The [`Format`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee
 
 ***
 
-### `fill`
+### `fill` (Color class)
 A color in css string format. For example:  `#123456`,  `rgb(255,0,0)`, `rgba(0,255,0,0.5)` or `“blue”`
 
 ```javascript
 Chart1.panel.format.fill = “blue”;
 ```
 
-### `round`
+### `round` ([`Point`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Point.html) class)
 Amount in pixels of roundness of rectangle corners (x: horizontal, y: vertical)
 
 ```javascript
@@ -27,14 +27,14 @@ Chart1.panel.format.round = { x:10, y:10 }
 Chart1.legend.format.round.y = 5;
 ```
 
-### `transparency`
+### `transparency` (Number)
 Amount of semi-glass effect, from 0 to 1. (default is zero)
 
 ```javascript
 Chart1.legend.format.transparency = 0.5;
 ```
 
-### `shadow`
+### `shadow` ([`Shadow`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Shadow.html) class)
 Properties to control drop-shadow visibility behind filled shapes or stroked lines.
 
 ```javascript
@@ -46,7 +46,7 @@ s.blur = 5;
 s.color = “silver”;
 ```
 
-### `gradient`
+### `gradient` ([`Gradient`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Gradient.html) class)
 Attributes to fill shapes using a gradient of colors:
 
 ```javascript
@@ -57,7 +57,7 @@ g.stops = [ 0, 0.1, 1 ];                  // percentages from 0 to 1 for each co
 g.direction = “topbottom”;                // “bottomtop”, “leftright”, “rightleft”, “radial”, “diagonalup”, “diagonaldown”
 ```
 
-### `stroke`
+### `stroke` ([`Stroke`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Stroke.html) class)
 Attributes used to draw lines and outlines around filled shapes:
 
 ```javascript
@@ -70,7 +70,7 @@ s.dash = [ 5,10 ];          // dot-dash... array of pixels (default is null to d
 s.gradient.visible = true;  // gradient object with colors, direction, etc
 ```
 
-### `font`
+### `font` ([`Font`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Font.html) class)
 Properties to display text:
 
 ```javascript
