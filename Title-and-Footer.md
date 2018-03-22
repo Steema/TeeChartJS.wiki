@@ -7,7 +7,7 @@ Chart1.title.text = “Hello”;
 Chart1.footer.text = “World”;
 ```
 
-Multiple-line text is done by adding “\n” line-feed delimiters:
+Multiple-line text is done by adding `\n` line-feed delimiters:
 
 ```javascript
 Chart1.title.text = “Hello \n World”;
