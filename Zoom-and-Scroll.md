@@ -1,5 +1,3 @@
-## Zoom and Scroll
-
 Charts can be zoomed and scrolled by manual code or mouse / touch events.
 
 Default behaviour is to drag the right mouse button inside axes to scroll, and drag a rectangle using the left mouse button to zoom / unzoom (zoom dragging to bottom-right direction, and unzoom dragging to left-top direction).
