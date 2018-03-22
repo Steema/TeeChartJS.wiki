@@ -25,6 +25,6 @@ Other parts of the Chart
 Chart behaviour
 * [Zoom and Scroll](Zoom-and-Scroll)
 * [Exporting a Chart](wiki/Exporting-a-Chart)
+* [Charting Tools](https://github.com/Steema/TeeChartJS/wiki/Charting-Tools)  
 
-[Charting Tools](https://github.com/Steema/TeeChartJS/wiki/Charting-Tools)  
-Acknowledgements
+[Acknowledgements](Acknowledgements)
