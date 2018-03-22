@@ -3,12 +3,12 @@ Most objects (like Series, Annotations and chart sub-objects) include a `format`
 The [`Format`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Format.html) class provides the following properties:
 
 * [`fill`](#fill)
-* [`round`](round)
-* [`transparency`](transparency)
-* [`shadow`](shadow)
-* [`gradient`](gradient)
-* [`stroke`](stroke)
-* [`font`](font)
+* [`round`](#round)
+* [`transparency`](#transparency)
+* [`shadow`](#shadow)
+* [`gradient`](#gradient)
+* [`stroke`](#stroke)
+* [`font`](#font)
 
 ***
 
