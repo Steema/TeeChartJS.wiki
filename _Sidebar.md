@@ -1,4 +1,6 @@
 [Introduction](https://github.com/Steema/TeeChartJS/wiki)
+* [Creating a simple Chart](https://github.com/Steema/TeeChartJS/wiki/Simple-Chart)
+* [Main properties and classes](https://github.com/Steema/TeeChartJS/wiki/Main-Properties)
 
 Elements
 * [The Tee namespace](https://github.com/Steema/TeeChartJS/wiki/Tee-namespace)
