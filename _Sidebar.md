@@ -8,12 +8,12 @@ Elements
 
 Chart formatting
 * [Bounds and position](https://github.com/Steema/TeeChartJS/wiki/Bounds)
-* Format
-* Background
-* Title and Footer
+* [Format](https://github.com/Steema/TeeChartJS/wiki/Format)
+* [Background](https://github.com/Steema/TeeChartJS/wiki/Background)
+* [Title and Footer](https://github.com/Steema/TeeChartJS/wiki/Title-and-Footer)
 
 Series
-* Adding data to series
+* [Adding data to series](https://github.com/Steema/TeeChartJS/wiki/Series-Data)
 * Series
 * Series and Colors
 
