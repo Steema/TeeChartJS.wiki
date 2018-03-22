@@ -43,9 +43,9 @@ function draw() {
 <body onload="draw()">
 ```
 
-The resulting output chart is a live chart looking like this static image:
+The resulting output chart is a live chart looking like this static image (we can't put he live version in this wiki):
 
-
+![Simple Chart](https://github.com/Steema/TeeChartJS/wiki/startguidechart.png)
 
 The above code does the following:
 
