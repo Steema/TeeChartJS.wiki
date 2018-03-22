@@ -1,6 +1,6 @@
 The indicator where series names and series points are displayed is called the [`Legend`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Chart.Legend.html).
 
-Several properties can be used to customize the legend behaviour and appearance.
+Several properties can be used to customize the legend behaviour and appearance. Ie:
 
 ```javascript
 Chart1.legend.visible = true;
