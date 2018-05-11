@@ -2,7 +2,7 @@ Most objects (like Series, Annotations and chart sub-objects) include a `format`
 
 The [`Format`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee/Tee.Format.html) class provides the following properties:
 
-* ["fill"](#fill)
+* ['fill'](#fill)
 * [`round`](#round)
 * [`transparency`](#transparency)
 * [`shadow`](#shadow)
@@ -12,7 +12,7 @@ The [`Format`](http://www.steema.com/files/public/teechart/html5/latest/docs/tee
 
 ***
 
-### "fill" (Color)
+### 'fill' (Color)
 A color in css string format. For example:  `#123456`,  `rgb(255,0,0)`, `rgba(0,255,0,0.5)` or `“blue”`
 
 ```javascript
